@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details - FreelanceHub</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="job-details">
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">F</span>
+                <span>FreelanceHub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="freelancers.html">Freelancers</a></li>
+                <li><a href="jobs.html" class="active">Jobs</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <section class="section job-details-page">
+        <div class="breadcrumb container">
+            <a href="index.html">Home</a> /
+            <a href="jobs.html">Jobs</a> /
+            <span id="job-breadcrumb">Need a React Developer for E-commerce Website</span>
+        </div>
+
+        <div class="container">
+            <div class="grid grid-2 job-grid">
+                <div>
+                    <div class="card job-summary-card">
+                        <div class="flex flex-between align-start">
+                            <div>
+                                <p class="eyebrow" id="job-status">Active</p>
+                                <h1 id="job-title">Need a React Developer for E-commerce Website</h1>
+                            </div>
+                            <span class="badge badge-success" id="job-status-badge">Active</span>
+                        </div>
+                        <div id="job-tags" class="job-tags badge-list">
+                            <span class="badge badge-primary">React</span>
+                            <span class="badge badge-primary">Node.js</span>
+                            <span class="badge badge-primary">MongoDB</span>
+                        </div>
+                        <div id="job-meta" class="job-meta">
+                            <span>📍 <strong id="job-location">Remote</strong></span>
+                            <span>💰 <strong id="job-budget">$2,000 - $3,000</strong></span>
+                            <span>⏱️ <strong id="job-duration">2-4 weeks</strong></span>
+                            <span>📅 <strong id="job-posted">Posted 2 days ago</strong></span>
+                        </div>
+
+                        <div id="job-description">
+                            <p>We are looking for an experienced React developer to build a modern e-commerce website from scratch.</p>
+                        </div>
+                        <div id="job-scope">
+                            <h2>Project Scope</h2>
+                            <ul class="check-list" style="margin-top: 1rem;">
+                                <li>Product catalog with search and filter functionality</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Requirements</h2>
+                        <ul id="job-requirements" class="check-list" style="margin-top: 1rem;">
+                            <li>Minimum 3 years of React experience</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h2>Timeline</h2>
+                        <p id="job-timeline">We expect the project to be completed within 2-4 weeks.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card">
+                        <h2>Job Overview</h2>
+                        <div id="job-overview" class="job-overview">
+                            <div class="job-overview-row">
+                                <span>Budget</span>
+                                <strong>$2,000 - $3,000</strong>
+                            </div>
+                        </div>
+                        <a href="login.html" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 2rem;">Apply for Job</a>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%; margin-top: 1rem;">Contact Client</a>
+                    </div>
+
+                    <div class="card">
+                        <h2>About the Client</h2>
+                        <div class="job-client">
+                            <img id="job-client-avatar" src="assets/images/imgFMP1.jfif" alt="Client">
+                            <div>
+                                <h4 id="job-client-name" style="margin: 0;">TechStart Inc.</h4>
+                                <p id="job-client-location" class="text-muted" style="margin: 0.25rem 0;">United States</p>
+                                <div class="rating" id="job-client-rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span>4.8 (15 reviews)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FreelanceHub</h4>
+                <p style="color: rgba(255,255,255,0.7);">Connecting talented freelancers with clients worldwide.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon facebook" aria-label="Facebook">f</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon twitter" aria-label="Twitter">t</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon linkedin" aria-label="LinkedIn">in</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon instagram" aria-label="Instagram">ig</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>For Clients</h4>
+                <ul>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>For Freelancers</h4>
+                <ul>
+                    <li><a href="register.html">Become a Freelancer</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="pricing.html">Earn Money</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FreelanceHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/details.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Details - FreelanceHub</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="service-details">
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">F</span>
+                <span>FreelanceHub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="freelancers.html">Freelancers</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <section class="section service-details-page">
+        <div class="breadcrumb container">
+            <a href="index.html">Home</a> /
+            <a href="services.html">Services</a> /
+            <span id="service-breadcrumb">Custom Website Development</span>
+        </div>
+
+        <div class="container">
+            <div class="grid grid-2" style="align-items: flex-start; gap: 2.5rem;">
+                <div>
+                    <div class="card service-hero-card">
+                        <img id="service-hero-image" src="assets/images/imgCustomWebsiteDevelopment.jfif" alt="Custom Website Development" class="responsive-img">
+                    </div>
+
+                    <div class="card">
+                        <h1 id="service-title">Custom Website Development</h1>
+                        <div id="service-rating" class="rating mb-3">
+                            <span class="stars">★★★★★</span>
+                            <span>4.9 (234 reviews)</span>
+                        </div>
+                        <div class="flex flex-between align-center mb-3">
+                            <div>
+                                <div class="eyebrow">Starting from</div>
+                                <div class="price" id="service-price">$500</div>
+                                <small class="text-muted" id="service-price-note">Project-based pricing</small>
+                            </div>
+                            <a id="service-order-link" href="checkout.html?service=custom-website-development" class="btn btn-primary">Order This Service</a>
+                        </div>
+                        <div id="service-description">
+                            <p>I will build a modern, blazing-fast website tailored to your brand. Every engagement starts with discovery, UX wireframes, and performance-first development.</p>
+                            <p>Expect clean, SEO-friendly code, animations, accessibility best practices, and detailed documentation so your team can scale confidently.</p>
+                            <ul>
+                                <li>Custom design mapped to your brand system</li>
+                                <li>Responsive layouts for desktop, tablet, and mobile</li>
+                                <li>CMS/blog setup on your stack of choice</li>
+                                <li>Contact forms with automations and spam protection</li>
+                                <li>30 days of post-launch support</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2 id="service-review-count">Reviews (234)</h2>
+                        <div id="service-reviews" class="review-list">
+                            <div class="review-item">
+                                <div class="flex flex-between mb-2">
+                                    <div>
+                                        <strong>John Smith</strong>
+                                        <div class="rating"><span class="stars">★★★★★</span></div>
+                                    </div>
+                                    <span class="review-time">2 weeks ago</span>
+                                </div>
+                                <p>The site looks incredible and loads faster than our previous build. Communication was on point every step.</p>
+                            </div>
+                            <div class="review-item">
+                                <div class="flex flex-between mb-2">
+                                    <div>
+                                        <strong>Emily Davis</strong>
+                                        <div class="rating"><span class="stars">★★★★★</span></div>
+                                    </div>
+                                    <span class="review-time">1 month ago</span>
+                                </div>
+                                <p>Great collaboration experience! She was proactive with suggestions and delivered ahead of schedule.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card">
+                        <h3>What's Included</h3>
+                        <div id="service-includes" class="service-includes">
+                            <div class="flex flex-between">
+                                <span>Number of Pages</span>
+                                <strong>Up to 5 core pages</strong>
+                            </div>
+                            <div class="flex flex-between">
+                                <span>Tech Stack</span>
+                                <strong>React / Next.js / Astro</strong>
+                            </div>
+                            <div class="flex flex-between">
+                                <span>Design Customization</span>
+                                <strong>Full</strong>
+                            </div>
+                            <div class="flex flex-between">
+                                <span>Revisions</span>
+                                <strong>3 rounds</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Your Expert</h3>
+                        <div class="service-seller">
+                            <img id="service-seller-image" src="assets/images/imgSarahJohnson.jfif" alt="Sarah Johnson">
+                            <div>
+                                <strong id="service-seller-name">Sarah Johnson</strong>
+                                <p id="service-seller-title" class="text-muted">Full-Stack Web Developer</p>
+                                <div id="service-seller-rating" class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                            </div>
+                        </div>
+                        <a id="service-seller-link" href="freelancer-profile.html?freelancer=sarah-johnson" class="btn btn-outline" style="width: 100%; margin-top: 1rem;">View Full Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FreelanceHub</h4>
+                <p style="color: rgba(255,255,255,0.7);">Connecting talented freelancers with clients worldwide.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon facebook" aria-label="Facebook">f</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon twitter" aria-label="Twitter">t</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon linkedin" aria-label="LinkedIn">in</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon instagram" aria-label="Instagram">ig</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>For Clients</h4>
+                <ul>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>For Freelancers</h4>
+                <ul>
+                    <li><a href="register.html">Become a Freelancer</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="pricing.html">Earn Money</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FreelanceHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/details.js"></script>
+</body>
+</html>
+
